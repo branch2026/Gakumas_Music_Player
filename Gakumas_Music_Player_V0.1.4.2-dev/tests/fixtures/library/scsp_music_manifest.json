@@ -1,0 +1,29 @@
+[
+  {
+    "id": "demo_01",
+    "title": "人工测试音 01（非游戏歌曲）",
+    "audio": "music_demo_01.wav",
+    "cover": "jacket_demo_01.png",
+    "kind": "WAV",
+    "evidence": "清单指定",
+    "subsong": 1
+  },
+  {
+    "id": "demo_02",
+    "title": "人工测试音 02（非游戏歌曲）",
+    "audio": "music_demo_02.wav",
+    "cover": "jacket_demo_02.png",
+    "kind": "WAV",
+    "evidence": "清单指定",
+    "subsong": 1
+  },
+  {
+    "id": "demo_03",
+    "title": "人工测试音 03（非游戏歌曲）",
+    "audio": "music_demo_03.wav",
+    "cover": "jacket_demo_03.png",
+    "kind": "WAV",
+    "evidence": "清单指定",
+    "subsong": 1
+  }
+]
