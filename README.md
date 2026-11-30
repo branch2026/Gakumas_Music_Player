@@ -1,3 +1,6 @@
+<img width="1106" height="793" alt="image" src="https://github.com/user-attachments/assets/08b7ed95-f777-47ff-af6e-1c9fc13925f5" />
+
+
 # Gakumas Music Player
 
 **THE IDOLM@STER Gakuen Music Player**  
@@ -128,7 +131,5 @@ Gakumas Music Player 是一款面向《学園アイドルマスター》（简�
 [GNU General Public License v3.0 (GPL-3.0)](LICENSE)
 
 ## 免责声明
-
-本项目为非官方音乐鉴赏及技术研究工具，与游戏官方及 Bandai Namco Entertainment 无隶属关系。
 
 本仓库不包含游戏原始资源索引、游戏音乐或游戏封面。所有游戏音乐、角色、图片及相关资源的版权归各自权利人所有。请在具有相应访问权限的情况下使用本工具，并遵守适用法律、版权及服务条款。
