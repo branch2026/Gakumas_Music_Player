@@ -1,4 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
-  <ItemGroup><Compile Include="..\src\Library.cs" Link="Library.cs"/><Compile Include="..\src\ResourceScan.cs" Link="ResourceScan.cs"/><Compile Include="..\src\SongGridLayout.cs" Link="SongGridLayout.cs"/><Compile Include="..\src\SmoothScroll.cs" Link="SmoothScroll.cs"/><Compile Include="..\src\PlaybackEndPolicy.cs" Link="PlaybackEndPolicy.cs"/><Compile Include="..\src\PlayerSettings.cs" Link="PlayerSettings.cs"/><Compile Include="..\src\PortablePaths.cs" Link="PortablePaths.cs"/></ItemGroup>
-</Project>
